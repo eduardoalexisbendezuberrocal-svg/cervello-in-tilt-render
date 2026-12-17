@@ -202,6 +202,8 @@ t14=W("r14","finalmente")
 KO(M,E_("r13")+0.3,x=-9,y=CY-1.5,rz=-90); KO(M,S_("r14")+0.2,rz=-90)
 for a,sg in (("R",1),("L",-1)): K_(M,f"upperarm01.{a}",S_("r14"),x=0,z=sg*38); K_(M,f"upperarm01.{a}",t14,x=0,z=sg*-60); K_(M,f"lowerarm01.{a}",t14,x=0)
 K_(M,"head",t14,x=-20)
+for a,sg in (("R",1),("L",-1)): K_(M,f"upperarm01.{a}",E_("r14")+0.2,x=0,z=sg*-60); K_(M,f"upperarm01.{a}",E_("r14")+0.7,x=0,z=sg*38); K_(M,f"lowerarm01.{a}",E_("r14")+0.7,x=-8)
+K_(M,"head",E_("r14")+0.7,x=0)
 # r15 empty bus arrives, Marco boards and sits
 for rig,_ in PASS: KO(rig,S_("r15")-0.5,x=rig.location.x); 
 for rig,_ in PASS:
